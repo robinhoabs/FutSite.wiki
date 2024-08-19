@@ -1,5 +1,4 @@
 ![Brasileirao-2024-tabela-completa-com-todos-os-jogos-do-Campeonato-Brasileiro](https://github.com/user-attachments/assets/73461ad9-80c4-491d-b96f-89a6855ea52e)
-![image](https://github.com/user-attachments/assets/7a873df8-e371-4a07-b594-d44c78d671b1)
 ![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![Veggeti-Vasco](https://github.com/user-attachments/assets/9f35d5da-dacb-41a1-875a-bbed03c4d89b)
