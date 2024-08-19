@@ -2,7 +2,6 @@
 ![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![000_34QA9A8-1](https://github.com/user-attachments/assets/2e004b1d-1992-4cb5-9240-e5f4019c70ef)
-user-attachments/assets/9f35d5da-dacb-41a1-875a-bbed03c4d89b)
 ![yuri_alberto_em_acao_contra_o_gremio_pelo_8w9f](https://github.com/user-attachments/assets/673e413d-bcc0-4514-a27b-4b0f1a67a067)
 ![622_eb6f47d3-4051-4051-a4ac-3250da3fac33-1-1024x536](https://github.com/user-attachments/assets/6fd9319f-4413-49db-b090-e71ce8d8cbf4)
 ![AGIF24072121130918-1-aspect-rati
@@ -24,3 +23,4 @@ ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attac
 ![image](https://github.com/user-attachments/assets/d0c9d5c5-a7a8-4af4-a4f9-fa83c717b8c6)
 ![portaldogremista com_ br-pelo-futebol-tecnico-do-gremio-sai-em-defesa-de-soteldo-e-faz-apelo-sincero-soteldo-gremio-x-sao-jose](https://github.com/user-attachments/assets/35147d69-a6eb-4006-a17c-0b1cadd13396)
 ![863999ae130d47c8b8384780176b89f7](https://github.com/user-attachments/assets/0ab078a9-2da3-44fb-a10e-b7b5ca77ea92)
+![medias itatiaia com](https://github.com/user-attachments/assets/2382ce3a-f57c-4b1b-bd81-8195b225e36e)
