@@ -1,1 +1,1 @@
-Textos : Notícias recentes
+Textos : Colocados após começar montagem do site
