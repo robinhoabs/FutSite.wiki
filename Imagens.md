@@ -3,3 +3,6 @@
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![Veggeti-Vasco](https://github.com/user-attachments/assets/9f35d5da-dacb-41a1-875a-bbed03c4d89b)
 ![yuri_alberto_em_acao_contra_o_gremio_pelo_8w9f](https://github.com/user-attachments/assets/673e413d-bcc0-4514-a27b-4b0f1a67a067)
+![622_eb6f47d3-4051-4051-a4ac-3250da3fac33-1-1024x536](https://github.com/user-attachments/assets/6fd9319f-4413-49db-b090-e71ce8d8cbf4)
+![AGIF24072121130918-1-aspect-ratio-512-320](https://github.com/user-attachments/assets/64fad216-9ea1-4784-8bd7-e1ef8220bba9)
+![tiquinho-soares-botafogo-2023-1684335333-107293](https://github.com/user-attachments/assets/481fe6c3-1841-448a-9468-ead11401c598)
