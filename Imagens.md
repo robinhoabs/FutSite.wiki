@@ -6,3 +6,6 @@
 ![622_eb6f47d3-4051-4051-a4ac-3250da3fac33-1-1024x536](https://github.com/user-attachments/assets/6fd9319f-4413-49db-b090-e71ce8d8cbf4)
 ![AGIF24072121130918-1-aspect-ratio-512-320](https://github.com/user-attachments/assets/64fad216-9ea1-4784-8bd7-e1ef8220bba9)
 ![tiquinho-soares-botafogo-2023-1684335333-107293](https://github.com/user-attachments/assets/481fe6c3-1841-448a-9468-ead11401c598)
+![eduardo-sasha-comemora-gol-marcado-em-red-b
+![futebol-1991951](https://github.com/user-attachments/assets/8e11c8f8-3e45-4ca5-a314-6d207db616ee)
+ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attachments/assets/a93599d9-15dc-4a51-899f-8d07ee3bffb4)
