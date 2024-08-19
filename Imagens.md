@@ -24,5 +24,4 @@ ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attac
 ![image](https://github.com/user-attachments/assets/d0c9d5c5-a7a8-4af4-a4f9-fa83c717b8c6)
 ![IMG-1422_7617](https
 ![portaldogremista com_ br-pelo-futebol-tecnico-do-gremio-sai-em-defesa-de-soteldo-e-faz-apelo-sincero-soteldo-gremio-x-sao-jose](https://github.com/user-attachments/assets/35147d69-a6eb-4006-a17c-0b1cadd13396)
-://github.com/user-attachments/assets/43699c65-f061-4229-ae89-87e56d082773)
 ![863999ae130d47c8b8384780176b89f7](https://github.com/user-attachments/assets/0ab078a9-2da3-44fb-a10e-b7b5ca77ea92)
