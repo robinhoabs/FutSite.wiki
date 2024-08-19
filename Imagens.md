@@ -3,3 +3,4 @@
 ![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![Veggeti-Vasco](https://github.com/user-attachments/assets/9f35d5da-dacb-41a1-875a-bbed03c4d89b)
+![yuri_alberto_em_acao_contra_o_gremio_pelo_8w9f](https://github.com/user-attachments/assets/673e413d-bcc0-4514-a27b-4b0f1a67a067)
