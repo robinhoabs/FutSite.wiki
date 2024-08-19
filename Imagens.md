@@ -31,3 +31,4 @@ ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attac
 ![sudamericana-750px_6](https://github.com/user-attachments/assets/dccdcb9f-9b69-49ab-bb4b-83b0d7eabcff)
 ![1717280599665b9f5700de9_1717280599_3x2_md](https://github.com/user-attachments/assets/fc89070d-ba22-4ebe-b2fd-ffe274108221)
 ![16963421688586](https://github.com/user-attachments/assets/30374b94-3444-4f97-9639-bab93e23fe27)
+![escudos_do_corinthianscopia129676](https://github.com/user-attachments/assets/49a06289-5eb5-4636-a8af-6f728c28a532)
