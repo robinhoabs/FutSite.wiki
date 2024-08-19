@@ -29,3 +29,4 @@ ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attac
 ![libertadores-generico_1-1024x751-1](https://github.com/user-attachments/assets/4b4022a8-988e-4bb2-8fa8-b306a8d169dc)
 ![Copa-do-Brasil-2024-veja-quais-sao-os-confrontos-da-primeira-fase-912x569](https://github.com/user-attachments/assets/761c0d65-13d3-472f-bde2-c626fb834eb2)
 ![sudamericana-750px_6](https://github.com/user-attachments/assets/dccdcb9f-9b69-49ab-bb4b-83b0d7eabcff)
+![1717280599665b9f5700de9_1717280599_3x2_md](https://github.com/user-attachments/assets/fc89070d-ba22-4ebe-b2fd-ffe274108221)
