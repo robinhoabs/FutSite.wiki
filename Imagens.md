@@ -1,8 +1,7 @@
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fchutedeplaca.com.br%2Ffutebol%2Ftimes%2Fpalmeiras%2Fcomo-estevao-pode-ajudar-o-palmeiras-a-aumentar-lucros-com-vendas-ao-chelsea%2F&psig=AOvVaw1FtEam2BI3ziDYw0ot3BAk&ust=1724760685917000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKCh7aHQkogDFQAAAAAdAAAAABAE
+
 ![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![000_34QA9A8-1](https://github.com/user-attachments/assets/2e004b1d-1992-4cb5-9240-e5f4019c70ef)
-![yuri_alberto_em_acao_contra_o_gremio_pelo_8w9f](https://github.com/user-attachments/assets/673e413d-bcc0-4514-a27b-4b0f1a67a067)
 ![622_eb6f47d3-4051-4051-a4ac-3250da3fac33-1-1024x536](https://github.com/user-attachments/assets/6fd9319f-4413-49db-b090-e71ce8d8cbf4)
 ![AGIF24072121130918-1-aspect-rati
 ![000_34QA9A8-1](https://github.com/user-attachments/assets/286983cd-eae6-4fa7-b631-935e3711891f)
@@ -32,3 +31,5 @@ ull-bragantino-x-bahia-1681603105874_v2_1920x1280](https://github.com/user-attac
 ![1717280599665b9f5700de9_1717280599_3x2_md](https://github.com/user-attachments/assets/fc89070d-ba22-4ebe-b2fd-ffe274108221)
 ![16963421688586](https://github.com/user-attachments/assets/30374b94-3444-4f97-9639-bab93e23fe27)
 ![escudos_do_corinthianscopia129676](https://github.com/user-attachments/assets/49a06289-5eb5-4636-a8af-6f728c28a532)
+![b1xstzvyipcj](https://github.com/user-attachments/assets/0d60d508-04dc-499f-a3d7-fab981e32d45)
+![1724242669](https://github.com/user-attachments/assets/d0e917ca-0212-4dcc-a88b-a034c438827b)
