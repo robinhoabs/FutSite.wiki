@@ -1,5 +1,4 @@
 
-![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![000_34QA9A8-1](https://github.com/user-attachments/assets/2e004b1d-1992-4cb5-9240-e5f4019c70ef)
 ![622_eb6f47d3-4051-4051-a4ac-3250da3fac33-1-1024x536](https://github.com/user-attachments/assets/6fd9319f-4413-49db-b090-e71ce8d8cbf4)
