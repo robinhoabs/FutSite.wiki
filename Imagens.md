@@ -1,4 +1,4 @@
-![Brasileirao-2024-tabela-completa-com-todos-os-jogos-do-Campeonato-Brasileiro](https://github.com/user-attachments/assets/73461ad9-80c4-491d-b96f-89a6855ea52e)
+https://www.google.com/search?sca_esv=c1de23d84a16456d&rlz=1C1GCEA_enBR859&sxsrf=ADLYWIJNozHYiS17ipDctb3h1LbvuVDA7Q:1724674273528&q=estev%C3%A3o&udm=2&fbs=AEQNm0AuaLfhdrtx2b9ODfK0pnmiLmQjKZFCfiSaLppBAFpKn7pkdRGmNzWgJ9O1TQYfAaVB4jrpxZ_svt2roO8O2jfYiV-JqyPrfj3f2fStIb4HqwkkvAD08YHKHeG4_ruKI-twucbBjQ8fiFLDMOLAi1kNJJ4jwtUmOHr9Bg8Lr0a0tZXxOpWxF03ZL7bNggyp7C3yHvxdO55PGoEDzrHsw8Pkn_WxPg&sa=X&ved=2ahUKEwjg57Sr0JKIAxUepZUCHa7QCOAQtKgLegQICRAB&biw=1366&bih=641&dpr=1#vhid=ahZ-IMH1gaNVYM&vssid=mosaic
 ![52805999872_31e3e0b47d_h-1](https://github.com/user-attachments/assets/09df06f0-9175-4a7c-83c7-bcda70eedff0)
 ![toca-no-calleri-que-e-gol-1694988729](https://github.com/user-attachments/assets/605f4656-1d54-4007-9856-2b7a492c223d)
 ![000_34QA9A8-1](https://github.com/user-attachments/assets/2e004b1d-1992-4cb5-9240-e5f4019c70ef)
